@@ -1,0 +1,39 @@
+import Link from "next/link";
+export default function Navbar() {
+  return (
+    <header className="w-full bg-white border-b sticky top-0 z-50">
+      <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4 ">
+        
+        {/* Logo */}
+        <div className="flex items-center gap-3">
+          <div className="bg-blue-900 text-white font-bold rounded-lg w-10 h-10 flex items-center justify-center">
+            A
+          </div>
+          <div>
+            <p className="font-semibold text-gray-800">ADAP</p>
+            <p className="text-xs text-gray-500">Consulting</p>
+          </div>
+        </div>
+
+        {/* RIGHT SIDE menu+boton*/}
+        <div className="flex items-center gap-8">
+          
+          {/* Menu */}
+          <nav className="hidden md:flex items-center gap-8 text-gray-600">
+            <Link href="/" className="hover:text-black">Inicio</Link>
+            <Link href="/services" className="hover:text-black">Servicios</Link>
+            <Link href="/about" className="hover:text-black">Nosotros</Link>
+            <Link href="/contact" className="hover:text-black">Contacto</Link>
+          </nav>
+
+          {/* Button */}
+          <button className="bg-blue-900 text-white px-5 py-2 rounded-lg font-medium hover:bg-blue-800">
+            Solicitar consulta
+          </button>
+
+        </div>
+
+      </div>
+    </header>
+  );
+}
