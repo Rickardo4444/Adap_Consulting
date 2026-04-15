@@ -1,4 +1,5 @@
 import { CheckCircle2 } from "lucide-react";
+import Image from "next/image";
 
 export default function About() {
   const points = [
@@ -46,22 +47,24 @@ export default function About() {
 
         {/* Bloque Imagen Derecha - Replicando el diseño de Figma */}
         <div className="relative">
-          {/* Imagen Principal (el equipo) */}
-          <div className="rounded-2xl overflow-hidden shadow-xl aspect-w-4 aspect-h-3">
-            <img 
-              src="/images/equipo-trabajando.jpg" // REEMPLAZA CON LA RUTA DE TU IMAGEN PRINCIPAL EN /public
-              alt="Equipo de ADAP Consulting colaborando" 
-              className="w-full h-full object-cover"
+          {/* Imagen principal */}
+          <div className="rounded-2xl overflow-hidden shadow-xl aspect-[4/3] relative">
+            <Image 
+              src="/images/equipo-trabajando.jpg"
+              alt="Equipo de ADAP Consulting colaborando"
+              fill
+              sizes="(max-width: 768px) 100vw, 50vw"
+              className="object-cover"
             />
           </div>
 
-          {/* Tarjeta FLOTANTE - Reemplazada por una IMAGEN */}
-          {/* El tamaño (w-32) y la posición (-bottom-6 -left-6) replican el efecto de Figma */}
-          <div className="absolute -bottom-6 -left-6 w-32 h-32 rounded-xl border-4 border-white shadow-2xl overflow-hidden bg-white">
-            <img 
-              src="/images/sello-experiencia.png" // REEMPLAZA CON LA RUTA DE TU SELLO O LOGO FLOTANTE EN /public
-              alt="Certificado o sello de experiencia" 
-              className="w-full h-full object-contain p-2" // Usa object-contain para logos/sellos con pading
+          {/* Imagen flotante */}
+          <div className="absolute bottom-4 left-4 w-32 h-32 rounded-xl border-4 border-white shadow-2xl overflow-hidden bg-white z-20">
+            <Image 
+              src="/images/sello-exp.jpg"
+              alt="Certificado o sello de experiencia"
+              fill
+              className="object-contain p-2"
             />
           </div>
         </div>
