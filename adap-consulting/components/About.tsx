@@ -59,9 +59,9 @@ export default function About() {
           </div>
 
           {/* Imagen flotante */}
-          <div className="absolute bottom-4 left-4 w-32 h-32 rounded-xl border-4 border-white shadow-2xl overflow-hidden bg-white z-20">
+          <div className="absolute bottom-4 left-4 w-32 h-32 rounded-xl shadow-2xl overflow-hidden z-20">
             <Image 
-              src="/images/sello-exp.jpg"
+              src="/images/sello-experiencias.png"
               alt="Certificado o sello de experiencia"
               fill
               className="object-contain p-2"
