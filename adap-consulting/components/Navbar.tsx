@@ -27,9 +27,10 @@ export default function Navbar() {
           </nav>
 
           {/* Button */}
-          <button className="bg-blue-900 text-white px-5 py-2 rounded-lg font-medium hover:bg-blue-800">
+          <Link href="/contact"
+            className="bg-blue-900 text-white px-5 py-2 rounded-lg font-medium hover:bg-blue-800 inline-block">
             Solicitar consulta
-          </button>
+          </Link>
 
         </div>
 
