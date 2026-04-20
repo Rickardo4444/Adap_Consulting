@@ -2,9 +2,9 @@ import { Mail, Phone, MapPin, Clock } from "lucide-react";
 
 export default function ContactSection() {
   return (
-    <section className="bg-gray-100 py-16">
+    <section id="formulario" className="bg-gray-100 py-16 scroll-mt-14">
       <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
-        
+      
         {/* FORMULARIO */}
         <div>
           <h2 className="text-2xl font-bold text-gray-800">
@@ -22,33 +22,27 @@ export default function ContactSection() {
               <input
                 type="text"
                 placeholder="Nombre completo*"
-                className="p-3 rounded bg-white text-black placeholder-gray-400 border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900"
-              />
+                className="p-3 rounded bg-white text-black placeholder-gray-400 border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900"/>
 
               <input
                 type="email"
                 placeholder="Email corporativo *"
-                className="p-3 rounded bg-white text-black placeholder-gray-400 border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900"
-              />
+                className="p-3 rounded bg-white text-black placeholder-gray-400 border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900"/>
             </div>
 
             <div className="grid grid-cols-2 gap-4">
               <input
                 type="text"
                 placeholder="Empresa *"
-                className="p-3 rounded bg-white text-black placeholder-gray-400 border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900"
-              />
+                className="p-3 rounded bg-white text-black placeholder-gray-400 border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900"/>
 
               <input
                 type="text"
                 placeholder="Teléfono"
-                className="p-3 rounded bg-white text-black placeholder-gray-400 border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900"
-              />
+                className="p-3 rounded bg-white text-black placeholder-gray-400 border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900"/>
             </div>
 
-            <select
-              className="p-3 rounded bg-white text-black border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900"
-            >
+            <select className="p-3 rounded bg-white text-black border border-gray-300 w-full focus:outline-none focus:ring-2 focus:ring-blue-900">
               <option className="text-gray-400">
                 Seleccione un servicio
               </option>

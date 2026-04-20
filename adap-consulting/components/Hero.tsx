@@ -1,3 +1,5 @@
+import ScrollLink from "./ScrolltoFormButtom";
+
 type HeroProps = {
   title: string;
   subtitle: string;
@@ -24,13 +26,14 @@ export default function Hero({ title, subtitle, badge, showButtons }: HeroProps)
 
         {showButtons && (
           <div className="mt-8 flex gap-4">
-            <button className="bg-teal-500 text-white px-6 py-3 rounded-lg font-medium hover:bg-teal-400">
+            
+            <ScrollLink href="/contact#formulario" targetId="formulario" path="/contact" className="bg-teal-500 text-white px-6 py-3 rounded-lg font-medium hover:bg-teal-400">
               Solicitar consulta →
-            </button>
+            </ScrollLink>
 
-            <button className="border border-gray-400 px-6 py-3 rounded-lg hover:bg-white hover:text-black">
-              Explorar servicios
-            </button>
+            <ScrollLink href="/services#servicios" targetId="servicios" path="/services" className="border border-gray-400 px-6 py-3 rounded-lg hover:bg-white hover:text-black">
+              Explorar Servicios
+            </ScrollLink>
           </div>
         )}
 

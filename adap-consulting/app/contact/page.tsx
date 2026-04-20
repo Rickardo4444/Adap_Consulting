@@ -8,8 +8,8 @@ export default function ContactPage() {
     <>
       <Hero
         badge="Contactenos"
-        title="Soluciones diseñadas para tu empresa"
-        subtitle="¿Tiene un proyecto en mente? Nuestro equipo está listo para ayudarle a transformar sus desafíos en oportunidades de crecimiento."
+        title="¿Tiene un proyecto en mente?"
+        subtitle="Nuestro equipo esta listo para ayudarle a tranformar sus desafios en oportunidades de crecimiento."
         showButtons={false}
       />
     

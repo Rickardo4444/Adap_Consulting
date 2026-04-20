@@ -62,7 +62,7 @@ export default function About({ showFull = false }: AboutProps) {
   return (
     <>
       {/* 🔹 SECCIÓN BASE (SIEMPRE) */}
-      <section className="py-24 bg-white">
+      <section id="pqAdap" className="bg-gray-100 py-16 scroll-mt-14">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
 
           {/* TEXTO */}

@@ -1,5 +1,7 @@
 import { Mail, Phone, MapPin} from "lucide-react";
+import ScrollLink from "./ScrolltoFormButtom";
 export default function Footer() {
+
   return (
     <footer className="bg-[#0a192f] text-white">
       {/* CTA Section */}
@@ -9,12 +11,16 @@ export default function Footer() {
           Contacte con nuestro equipo de expertos y descubra cómo podemos ayudarle a alcanzar sus objetivos estratégicos.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
-          <button className="bg-emerald-500 hover:bg-emerald-600 text-slate-900 font-bold px-8 py-3 rounded-lg flex items-center gap-2 transition-all">
-            Agendar reunión <span>→</span>
-          </button>
-          <button className="border border-slate-600 hover:bg-slate-800 px-8 py-3 rounded-lg font-medium transition-all">
+          <ScrollLink
+            href="/contact#formulario"
+            targetId="formulario"
+            path="/contact"
+            className="btn bg-emerald-500 hover:bg-emerald-600 text-slate-900 font-bold px-8 py-3 rounded-lg flex items-center gap-2 transition-all">
+            Agendar reunión<span>→</span>
+          </ScrollLink>
+          {/*<button className="border border-slate-600 hover:bg-slate-800 px-8 py-3 rounded-lg font-medium transition-all">
             Ver casos de éxito
-          </button>
+          </button>*/}
         </div>
       </div>
 
@@ -41,14 +47,22 @@ export default function Footer() {
             <li className="hover:text-emerald-400 cursor-pointer">Optimización Operativa</li>
           </ul>
         </div>
-
+        {/* Empresa */}
         <div>
           <h4 className="font-bold mb-6 text-slate-200">Empresa</h4>
           <ul className="space-y-4 text-sm text-slate-400">
-            <li className="hover:text-emerald-400 cursor-pointer">Nosotros</li>
-            <li className="hover:text-emerald-400 cursor-pointer">Equipo</li>
-            <li className="hover:text-emerald-400 cursor-pointer">Contacto</li>
-            <li className="hover:text-emerald-400 cursor-pointer">Carreras</li>
+            <li><ScrollLink href="/" targetId="/" path="/" className="hover:text-emerald-400 cursor-pointer" activeClassName="text-emerald-400">
+              Inicio
+            </ScrollLink></li>
+            <li><ScrollLink href="/services#servicios" targetId="servicios" path="/services" className="hover:text-emerald-400 cursor-pointer" activeClassName="text-emerald-400">
+              Servicio
+            </ScrollLink></li>
+            <li><ScrollLink href="/about#pqAdap" targetId="pqAdap" path="/about" className="hover:text-emerald-400 cursor-pointer" activeClassName="text-emerald-400">
+              Nosotros
+            </ScrollLink></li>
+            <li><ScrollLink href="/contact#formulario" targetId="formulario" path="/contact" className="hover:text-emerald-400 cursor-pointer" activeClassName="text-emerald-400">
+              Contactos
+            </ScrollLink></li>
           </ul>
         </div>
 

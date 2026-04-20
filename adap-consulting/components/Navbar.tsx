@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ScrollLink from "./ScrolltoFormButtom";
 export default function Navbar() {
   return (
     <header className="w-full bg-white border-b sticky top-0 z-50">
@@ -20,10 +21,21 @@ export default function Navbar() {
           
           {/* Menu */}
           <nav className="hidden md:flex items-center gap-8 text-gray-600">
-            <Link href="/" className="hover:text-black">Inicio</Link>
-            <Link href="/services" className="hover:text-black">Servicios</Link>
-            <Link href="/about" className="hover:text-black">Nosotros</Link>
-            <Link href="/contact" className="hover:text-black">Contacto</Link>
+            <ScrollLink href="/" path="/" className="transition">
+              Inicio
+            </ScrollLink>
+
+            <ScrollLink href="/services" path="/services" className="transition">
+              Servicios
+            </ScrollLink>
+
+            <ScrollLink href="/about" path="/about" className="transition">
+              Nosotros
+            </ScrollLink>
+
+            <ScrollLink href="/contact" path="/contact" className="transition">
+              Contacto
+            </ScrollLink>
           </nav>
 
           {/* Button */}

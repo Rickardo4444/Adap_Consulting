@@ -86,7 +86,7 @@ const extraServices2 = [
 
 export default function Services({ showExtra = false }: ServicesProps) {
   return (
-    <section className="py-20 bg-white">
+    <section id="servicios" className="bg-gray-100 py-16 scroll-mt-14">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* 🔹 ENCABEZADO 1 */}

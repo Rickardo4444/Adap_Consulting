@@ -9,7 +9,7 @@ export default function Home() {
       <Hero
         badge="Consultoría de Alto Rendimiento"
         title="Transformamos desafíos en oportunidades"
-        subtitle="Soluciones estratégicas de consultoría y energía..."
+        subtitle="Soluciones estratégicas de consultoría y energía que impulsan el crecimiento sostenible de su organizacion"
         showButtons={true}
       />
       <Stats />

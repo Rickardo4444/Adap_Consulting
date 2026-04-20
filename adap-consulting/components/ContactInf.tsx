@@ -6,7 +6,7 @@ export default function ContactInf() {
       <h2 className="text-2xl font-bold text-gray-800">
         ¿Prefiere una llamada directa?
       </h2>
-
+      
       <p className="text-gray-500 mt-2">
         Nuestro equipo comercial está disponible de lunes a viernes de 9:00 a 18:00
       </p>

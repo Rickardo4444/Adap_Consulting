@@ -6,9 +6,10 @@ export default function ServicesPage() {
     <>
       <Hero
         badge="Nuestros Servicios"
-        title="Soluciones diseñadas para tu empresa"
-        subtitle="Ofrecemos servicios en consultoría y energía..."
-        showButtons={true}
+        title="Servicios de Consultoria Integral"
+        subtitle="Ofrecemos soluciones especializadas en cosultoria estrategica y energia
+        sostenible, diseñadas para maximizar el valor de su organizacion."
+        showButtons={false}
       />
 
       <Services

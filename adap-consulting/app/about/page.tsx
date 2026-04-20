@@ -5,9 +5,10 @@ export default function AboutPage() {
       <>
         <Hero
           badge="Nosotros"
-          title="Soluciones diseñadas para tu empresa"
-          subtitle="Ofrecemos servicios en consultoría y energía..."
-          showButtons={true}
+          title="Nuestra Identidad"
+          subtitle="Somos una firma de consultoria estrategica especializada en maximizar el desempeño operativo y la
+          eficiencia energetica."
+          showButtons={false}
         />
   
         <About
