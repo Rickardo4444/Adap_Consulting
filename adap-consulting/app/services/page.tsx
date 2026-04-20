@@ -11,7 +11,9 @@ export default function ServicesPage() {
         showButtons={true}
       />
 
-      <Services/>
+      <Services
+        showExtra={true}
+      />
     </>
   );
 }

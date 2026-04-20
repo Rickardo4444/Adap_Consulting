@@ -13,8 +13,12 @@ export default function Home() {
         showButtons={true}
       />
       <Stats />
-      <Services />
-      <About />
+      <Services 
+        showExtra={false}
+      />
+      <About 
+        showFull={false}
+      />
     </>
   );
 }

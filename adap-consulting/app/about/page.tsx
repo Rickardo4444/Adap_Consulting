@@ -4,13 +4,15 @@ export default function AboutPage() {
   return (
       <>
         <Hero
-          badge="Nostros"
+          badge="Nosotros"
           title="Soluciones diseñadas para tu empresa"
           subtitle="Ofrecemos servicios en consultoría y energía..."
           showButtons={true}
         />
   
-        <About/>
+        <About
+        showFull={true}
+        />
       </>
     );
 }
