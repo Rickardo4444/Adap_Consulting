@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_about_points",
+  "info": {
+    "displayName": "point"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "desc": {
+      "type": "text"
+    }
+  }
+}
