@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_shared_stat_items",
+  "info": {
+    "displayName": "stat-item"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "text"
+    },
+    "label": {
+      "type": "text"
+    }
+  }
+}

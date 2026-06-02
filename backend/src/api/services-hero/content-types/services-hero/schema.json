@@ -1,0 +1,33 @@
+{
+  "kind": "singleType",
+  "collectionName": "services_heroes",
+  "info": {
+    "singularName": "services-hero",
+    "pluralName": "services-heroes",
+    "displayName": "services-hero"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "badge": {
+      "type": "string"
+    },
+    "showButtons": {
+      "type": "boolean",
+      "default": true
+    },
+    "buttons": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.hero-button"
+    }
+  }
+}

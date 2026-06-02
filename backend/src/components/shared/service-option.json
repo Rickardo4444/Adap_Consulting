@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_shared_service_options",
+  "info": {
+    "displayName": "service-option"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    }
+  }
+}

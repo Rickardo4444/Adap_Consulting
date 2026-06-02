@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_shared_footer_links",
+  "info": {
+    "displayName": "footer-link"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    },
+    "targetId": {
+      "type": "string"
+    },
+    "path": {
+      "type": "string"
+    }
+  }
+}

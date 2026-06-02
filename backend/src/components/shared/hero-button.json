@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_hero_buttons",
+  "info": {
+    "displayName": "hero-button",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    },
+    "targetId": {
+      "type": "string"
+    },
+    "path": {
+      "type": "string"
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": [
+        "primary",
+        "secondary"
+      ]
+    }
+  }
+}
